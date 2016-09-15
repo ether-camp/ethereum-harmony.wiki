@@ -59,7 +59,7 @@ If some algorithm constants or algorithms are different then the custom class (a
 
 
 Launch Harmony with 
-<pre>gradlew bootRun -Dethereumj.conf.file=ABS_PATH_TO/jungle.conf -DgenesisFile=<b>ABS_PATH_TO/jungle.json</b></pre>
+<pre>gradlew bootRun -Dethereumj.conf.file=<b>ABS_PATH_TO/jungle.conf</b> -DgenesisFile=<b>ABS_PATH_TO/jungle.json</b></pre>
 
 By default, Harmony will keep database at user home location at ~/ethereumj/database. To change that location you need to run with: 
 <pre>-Ddatabase.dir=<b>"~/ethereumj/PATH_TO_DATABASE"</b></pre>
