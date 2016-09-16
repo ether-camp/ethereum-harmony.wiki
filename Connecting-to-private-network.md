@@ -1,7 +1,11 @@
 Supposing we need to connect Harmony to network named jungle.
 
 ### Add network specific genesis file
-You must have genesis file <b>jungle.json</b>
+You must have genesis file let's call it: <b>jungle.json</b>
+The file will contain all the information about the 
+concrete blockchain genesis block, check the example
+of genesis file for the live Ethereum network : [frontier.json]( https://gist.githubusercontent.com/romanman/2802605b617eedc2d94c65ed7776db90/raw/481991fa1970200c075afe447fb900fe5b24f69f/frontier.json)
+
 
 ### Add network specific config file
 Create config file <b>jungle.conf</b> with content:
