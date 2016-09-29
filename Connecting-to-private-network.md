@@ -68,6 +68,10 @@ Launch Harmony with
 By default, Harmony will keep database at user home location at ~/ethereumj/database. To change that location you need to run with: 
 <pre>-Ddatabase.dir=<b>"~/ethereumj/PATH_TO_DATABASE"</b></pre>
 
+Default ports are:
+ - 30303 for peer. Use `-Dpeer.listen.port=33333` to change
+ - 8080 for web interface and JSON RPC. Use `-Dserver.port=8888` to change
+
 ### References
 Full ethereumj config file sample with description: https://github.com/ethereum/ethereumj/blob/develop/ethereumj-core/src/main/resources/ethereumj.conf
 
