@@ -17,15 +17,15 @@ peer.discovery.enabled = false
 # List of nodes the peer should connect to
 peer.active = [
     {
-            ip = <b>hostname1.com</b>
-            port = <b>30303</b>
-            nodeId = <b>e437a4836b77ad9d777...234542e21b95aa8c3489</b>
-        }
+       ip = <b>hostname1.com</b>
+       port = <b>30303</b>
+       nodeId = <b>e437a4836b77ad9d777...234542e21b95aa8c3489</b>
+    },  
     {
-            ip = <b>hostname2.com</b>
-            port = <b>30303</b>
-            nodeId = <b>4567a4836b77ad9d9ff...0d8542e21b95aa8c5e6c</b>
-        }
+        ip = <b>hostname2.com</b>
+        port = <b>30303</b>
+        nodeId = <b>4567a4836b77ad9d9ff...0d8542e21b95aa8c5e6c</b>
+    }
 ]
 
 # Network id
