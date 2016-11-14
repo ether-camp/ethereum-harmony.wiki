@@ -12,7 +12,7 @@ If you consider setting up Ethereum private network with Harmony as nodes, this 
 
 Install Ethereum Harmony on all nodes.
 
-Ethereum Harmony nodes uses [EterheumJ library](https://github.com/ethereum/ethereumj) and requires Java 8. To get latest version of the tool, git clone it
+Ethereum Harmony uses [EterheumJ library](https://github.com/ethereum/ethereumj) and requires Java 8. To get latest version of the tool, git clone it
 ```bash
  git clone git@github.com:ether-camp/ethereum-harmony.git
  cd ethereum-harmony
