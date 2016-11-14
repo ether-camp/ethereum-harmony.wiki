@@ -48,7 +48,7 @@ Example allocates some funds to address with private key "cow". You could add it
 Once your nodes get first block after genesis, you will not be able to change it without removing DB on these nodes and removing old blockchain. And all your nodes should use the same genesis. So make sure you have the same file on all nodes.
 
 ## Common node configuration
-Node configurations depends on node role in network but most parts are common for all roles in one private network.  
+Node configuration depends on node role in network but most parts are common for all roles in one private network.  
 You could find private network example configuration in repository: [private.conf](https://github.com/ether-camp/ethereum-harmony/blob/master/src/main/resources/private.conf). 
 When Harmony starts, configuration file is merged with [EterheumJ](https://github.com/ethereum/ethereumj)  configuration, so if you want to know all configuration options and their default values, take a look at [ethereumj.conf](https://github.com/ethereum/ethereumj/blob/develop/ethereumj-core/src/main/resources/ethereumj.conf)
 
