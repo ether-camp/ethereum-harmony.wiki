@@ -84,7 +84,7 @@ LevelDB is generally more stable than MapDB. Use Redis for high-load application
 blockchain.config.name = null
 blockchain.config.class = "org.ethereum.config.blockchain.FrontierConfig"
 ```
-Use either _"org.ethereum.config.blockchain.FrontierConfig"_ or _"org.ethereum.config.blockchain.HomesteadConfig"_. For private network you could use any of them but it should be the same on all nodes.  
+Use either _"org.ethereum.config.blockchain.FrontierConfig"_ or _"org.ethereum.config.blockchain.HomesteadConfig"_. For private network you could use either, but it should be the same on all nodes.  
 All improvements in Homestead are described in [official Ethereum documentation](http://www.ethdocs.org/en/latest/introduction/the-homestead-release.html).
 These changes are made for public network and affects mostly gas spendings and fixes potential vulnerabilities. So if you don't care about gas expense and your network is private, you will not see much difference.  
 
