@@ -174,7 +174,7 @@ Where privateKey is 64 characters hex.
 ### Recommended configuration
 ![Recommended configuration](http://www.plantuml.com/plantuml/svg/oyjFILM83avDJL780p4DOnMK7IrTd5tSkFBGf8pGfO9Iqqjp4ejW6h696c4NXGlxPkQb5Y5iTd43MO0fPuIGGtMhZQwk7QeRkT3CXAX0CGlJ34o_4592X2b6g6gC2DjaHDWc8vmsePchgujf39g0dXvU1yCyXHAU11HWTonE4uomcG00) 
 
-**Pros:** Stable and scalable, when one seed or one miner is down, private network keeps running
+**Pros:** Stable and scalable, when one seed or one miner is down, private network keeps running  
 **Cons:** Requires more resources than Minimal Configuration
 
 #### Seed configuration
