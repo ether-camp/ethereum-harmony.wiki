@@ -205,7 +205,7 @@ With Recommended Configuration you can restart or swap any node without downtime
 Now you have several nodes, same genesis file for all of them, their role-specific configuration, so you could start all nodes.
 
 Launch Harmony with following command:
-<pre>gradlew bootRun -Dethereumj.conf.file=<b>ABS_PATH_TO/private-configuration.conf</b> -DgenesisFile=<b>ABS_PATH_TO/private-genesis.json</b></pre>
+<pre>./gradlew bootRun -Dethereumj.conf.file=<b>ABS_PATH_TO/private-configuration.conf</b> -DgenesisFile=<b>ABS_PATH_TO/private-genesis.json</b></pre>
 
 Start with seed and miner nodes and after that you could add regular nodes to your network. When mining starts (takes up to 10 minutes on first run, much faster after miner restart), you could create contracts, invoke them and send funds like in real network.
 
