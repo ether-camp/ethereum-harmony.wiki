@@ -17,7 +17,7 @@ Ethereum Harmony uses [EterheumJ library](https://github.com/ethereum/ethereumj)
  git clone git@github.com:ether-camp/ethereum-harmony.git
  cd ethereum-harmony
 ```
-For more info about Harmony installation check [README](https://github.com/ether-camp/ethereum-harmony/blob/master/README.md).  
+For more information about Harmony installation check [README](https://github.com/ether-camp/ethereum-harmony/blob/master/README.md).  
 
 We'll start configuration from genesis. Genesis is the first block in your future network and it should be the same on all nodes.
 
