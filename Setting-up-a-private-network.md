@@ -45,7 +45,7 @@ Most values are in hexadecimal format, except balance. Balance values are in WEI
 
 Example allocates some funds to address with private key "cow". You could add it later on any node with *"Import Address"* dialog in *"Wallet"* section of Harmony and transfer money from it using this key. If you want to restrict access to ether, you could use *"New mnemonic address"* feature while running Harmony on any network, add one address, copy it to _alloc_ section and use such genesis in your future private network. 
 
-Once your nodes get a block after genesis, you will not be able to change it without removing DB on these nodes and removing old blockchain. And all your nodes should use the same genesis. So make sure you have the same file on all nodes.
+Once your nodes get first block after genesis, you will not be able to change it without removing DB on these nodes and removing old blockchain. And all your nodes should use the same genesis. So make sure you have the same file on all nodes.
 
 ## Common node configuration
 Node configurations depends on node role in network but most parts are common for all roles in one private network.  
