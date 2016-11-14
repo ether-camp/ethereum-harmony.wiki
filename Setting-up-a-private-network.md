@@ -118,7 +118,7 @@ This change in configuration requires manual start of mining from Harmony Termin
 node> miner_start 
 true
 ```
-Please note: with default settings on first run miner starts to building Mining DataSet which may take up to 10 minutes, so don't expect new blocks immediately after mining start.
+Please note: with default settings on first run miner builds Mining DataSet which may take up to 10 minutes, so don't expect new blocks immediately after mining start.
 
 #### Regular node configuration
 ```
