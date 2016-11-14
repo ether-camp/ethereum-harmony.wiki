@@ -199,7 +199,7 @@ sync.enabled = true
 ```
 And add seed nodes as active peers in config, the same way you do with Minimal Configuration, but for 2 seed nodes. Please refer to [Regular node configuration](#regular-node-configuration) in Minimal Configuration part.
 
-With Recommended Configuration you can restart or swap any node without downtime for whole network. You can add new seed nodes and new miners. This configuration is very similar to real network. 
+With Recommended Configuration you can restart or swap any node without downtime for whole network. You can add new seed nodes and new miners. This configuration is very similar to the real network, just a bit smaller. 
 
 ## Running your network
 Now you have several nodes, same genesis file for all of them, their role-specific configuration, so you could start all nodes.
