@@ -190,7 +190,7 @@ mine.start = true
 ```
 You have several miners now and you are required to keep synchronization between them. You should start mining process by running command `miner_start` in Harmony Terminal. Other miners will automatically break in. If you restart any miner, but not the all miners simultaneously, you are not required to manually start mining process. 
 
-Please note: with default settings on first run miner starts to building Mining DataSet which may take up to 10 minutes, so don't expect new blocks immediately after mining start.
+Please note: with default settings on first run miner builds Mining DataSet which may take up to 10 minutes, so don't expect new blocks immediately after mining start.
 
 #### Regular nodes configuration
 Enable sync in config:
