@@ -7,6 +7,8 @@ If you consider setting up Ethereum private network with Harmony as nodes, this 
   * [Minimal configuration](#minimal-configuration)
   * [Recommended configuration](#recommended-configuration)
 1. [Running your network](#running-your-network)
+1. [Integration with Geth](#integration-with-geth)
+1. [Securing your network](#securing-your-network)
 
 ## Installation
 
@@ -215,3 +217,64 @@ By default, Harmony will keep database at user home location at ~/ethereumj/data
 Default ports are:
  - 30303 for peer. Use `-Dpeer.listen.port=33333` to change it
  - 8080 for web interface and JSON RPC. Use `-Dserver.port=8888` to change it
+
+## Integration with Geth
+
+You could use [Geth](https://github.com/ethereum/go-ethereum) or other Ethereum clients for seed or miner nodes, moreover some of your seed nodes could be Harmony, others - Geth. 
+
+1. Initialize Geth DB with your genesis, same genesis, you use for Harmony:
+  ```bash
+  $ geth --datadir /ABS_PATH_TO/DB_FOLDER --networkid 365 --nodiscover --verbosity 6 --port 30309 init /ABS_PATH_TO/YOUR_PRIVATE_NET_GENESIS.json
+  ```
+  
+1. Run Geth seed node:
+  ```bash
+  $ geth --datadir /ABS_PATH_TO/DB_FOLDER --networkid 365 --nodiscover --verbosity 6 --port 30309 console
+  ```
+  
+1. Check your Geth seed enode to add it to your Harmony active peers:
+  ```
+  > admin.nodeInfo
+  {
+    enode: "enode://24990ae825aae59af337c98cac0f5948d9de7da70c0a0c99b4a50dd1b7d797eb5fa681f3727f8306351c175363c3a346941d5342fba1f844e7ec18cb1c347e84@[::]:30309?discport=0",
+    id: "24990ae825aae59af337c98cac0f5948d9de7da70c0a0c99b4a50dd1b7d797eb5fa681f3727f8306351c175363c3a346941d5342fba1f844e7ec18cb1c347e84",
+    ip: "::",
+    listenAddr: "[::]:30309",
+    name: "Geth/v1.5.1-stable/darwin/go1.7.1",
+    ports: {
+      discovery: 0,
+      listener: 30309
+    },
+    protocols: {
+      eth: {
+        difficulty: 2,
+        genesis: "0x05b2dc41ade973d26db921052bcdaf54e2e01b308c9e90723b514823a0923592",
+        head: "0x05b2dc41ade973d26db921052bcdaf54e2e01b308c9e90723b514823a0923592",
+        network: 365
+      }
+    }
+  }
+  ```
+
+## Securing your network
+
+If all nodes of your private network runs inside intranet and their incoming connection ports are not forwarded to whole Internet, you should not have any issues with security. But if you want your network to be accessed from Internet but restricted to certain persons, you need to take some security measures.  
+
+In case you need to be partially accessed from Internet, make special "gateway" node for it.  
+Configure it like usual seed node with some changes in config:
+```
+peer.trusted = [ { ip = "*"} ]
+peer.discovery.enabled = false
+peer.active = [
+# your seed nodes here
+]
+```
+This way only node that knows your gateway nodeId will be able to connect to your network. All other nodes even if they know host and port will be rejected. Also you may need to protect your Harmony web part and JSON RPC with HTTP Auth or Firewall.
+
+Another, more protected way is to manually add all nodes, connection from which is allowed, to peer.trusted list with their nodeIds, instead of `{ ip = "*"}`. It's more secure but you need to keep this list up-to-date and restart peer on update.
+
+NOTE: You should disable peer discovery for any node accessible from Internet:
+```
+peer.discovery = false
+```
+
