@@ -14,7 +14,7 @@
 
 `-Dpeer.listen.port=30303` - change peer port for incoming connections;
 
-`-Ddatabase.dir="~/ethereumj/database"` - path to database;
+`-Ddatabase.dir="ABS_PATH_TO/ethereumj/database"` - path to database;
 
 `-Dethereumj.conf.file=ABS_PATH_TO/ethereum.conf` - path to ethereumj configuration file;
 
