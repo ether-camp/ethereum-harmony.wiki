@@ -20,4 +20,16 @@
 
 `-DgenesisFile=ABS_PATH_TO/genesis.json` - path to genesis file;
 
+## HTTPS related options
+
+`-Dserver.ssl.key-store=keystore.p12` - path to certificate
+
+`-Dserver.ssl.key-store-password=123qwe` - password of certificate
+
+`-Dserver.ssl.keyStoreType=PKCS12`
+
+`-Dserver.ssl.keyAlias=tomcat` - name of certificate inside keystore container, if there are many
+
+
+
 Any option from [ethereumj.conf](https://github.com/ethereum/ethereumj/blob/master/ethereumj-core/src/main/resources/ethereumj.conf) can be set from command line.
