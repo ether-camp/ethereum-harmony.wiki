@@ -7,4 +7,4 @@ There is included a self-signed certificate in project sources. To run Harmony w
 
 `gradlew runRopsten -Dserver.ssl.key-store=keystore.p12 -Dserver.ssl.key-store-password=123qwe`
 
-Now Harmony could be used at https://localhost:8080
+Now Harmony could be used at **https://localhost:8080**
