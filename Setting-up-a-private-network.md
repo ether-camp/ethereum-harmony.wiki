@@ -278,3 +278,5 @@ NOTE: You should disable peer discovery for any node accessible from Internet:
 peer.discovery = false
 ```
 
+Also, consider setting up HTTPS for Harmony: [Enabling access via HTTPS](https://github.com/ether-camp/ethereum-harmony/wiki/Enabling-access-via-HTTPS)
+
