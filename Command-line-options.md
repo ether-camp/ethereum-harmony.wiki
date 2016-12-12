@@ -6,7 +6,7 @@
 | Ropsten      | `gradlew runRopsten` | Start server connecting to **Ropsten** network |
 | Test      | `gradlew runTest`      | Start server connecting to **Test** network |
 | Classic | `gradlew runClassic`      | Start server connecting to **Ethereum Classic** network |   
-| Private | `gradlew runPrivate`      | Start server, no network connection, single miner running|    
+| Private | `gradlew runPrivate`      | Start server, no network connection, miner could be running by invoking `miner_start` in Terminal page|    
 
 ## Available options
 
