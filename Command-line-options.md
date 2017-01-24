@@ -2,7 +2,7 @@
 
 | Environment        | Run      | ... |
 | ------------- |:-------------|------------- |
-| Live      | `gradlew bootRun` | Start server connecting to **Live** network |
+| Live      | `gradlew runMain` | Start server connecting to **Live** network |
 | Ropsten      | `gradlew runRopsten` | Start server connecting to **Ropsten** network |
 | Test      | `gradlew runTest`      | Start server connecting to **Test** network |
 | Classic | `gradlew runClassic`      | Start server connecting to **Ethereum Classic** network |   
