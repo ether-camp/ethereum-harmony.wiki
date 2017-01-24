@@ -55,18 +55,12 @@ If some algorithm constants or algorithms are different then the custom class (a
 
  `cd ethereum-harmony`
 
-1. System should have NodeJS to be installed https://nodejs.org/en/download/package-manager/
 
-1. Install bower via     `npm install -g bower`
-
-1. Run bower via         `bower install`
-
-
-Launch Harmony with 
+1. Launch Harmony with 
 <pre>gradlew bootRun -Dethereumj.conf.file=<b>ABS_PATH_TO/jungle.conf</b> -DgenesisFile=<b>ABS_PATH_TO/jungle.json</b></pre>
 
 By default, Harmony will keep database at user home location at ~/ethereumj/database. To change that location you need to run with: 
-<pre>-Ddatabase.dir=<b>"~/ethereumj/PATH_TO_DATABASE"</b></pre>
+<pre>-Ddatabase.dir=<b>PATH_TO_DATABASE</b></pre>
 
 Default ports are:
  - 30303 for peer. Use `-Dpeer.listen.port=33333` to change
