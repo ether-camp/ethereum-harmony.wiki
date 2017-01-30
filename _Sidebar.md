@@ -7,3 +7,5 @@
 [Setting up a private network](https://github.com/ether-camp/ethereum-harmony/wiki/Setting-up-a-private-network)
 
 [Enabling access via HTTPS](https://github.com/ether-camp/ethereum-harmony/wiki/Enabling-access-via-HTTPS)
+
+[Mining](https://github.com/ether-camp/ethereum-harmony/wiki/Mining)
