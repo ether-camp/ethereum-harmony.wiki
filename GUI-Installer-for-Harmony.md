@@ -1,5 +1,5 @@
 ## Installation
-We providing desktop installers for main network. There are versions for Win and Mac available at:
+We providing desktop installers for the main network. There are versions for Win and Mac available at:
 https://github.com/ether-camp/ethereum-harmony/releases/latest
 
 Running application could be stopped from system tray:
