@@ -32,7 +32,7 @@
 
 ## Minor options
 
-`-Djsonrpc.web3jCompliantError=true|false`  - change JSON-RPC error format. `true` is compatible with web3j
+`-Djsonrpc.web3jCompliantError=true|false`  - change JSON-RPC error format. `true` is for compatibility with web3j
 
 `-Dlogs.keepStdOut=true|false` - `true` to enable stdout output for logs
 
