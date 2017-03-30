@@ -36,4 +36,5 @@
 
 `-Dlogs.keepStdOut=true|false` - `true` to enable stdout output for logs
 
+----
 Any option from [ethereumj.conf](https://github.com/ethereum/ethereumj/blob/master/ethereumj-core/src/main/resources/ethereumj.conf) can be set from command line.
