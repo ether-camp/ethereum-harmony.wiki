@@ -30,6 +30,10 @@
 
 `-Dserver.ssl.keyAlias=tomcat` - name of certificate inside keystore container, if there are many
 
+## Minor options
 
+`-Djsonrpc.web3jCompliantError=true|false`  - change JSON-RPC error format. `true` is compatible with web3j
+
+`-Dlogs.keepStdOut=true|false` - `true` to enable stdout output for logs
 
 Any option from [ethereumj.conf](https://github.com/ethereum/ethereumj/blob/master/ethereumj-core/src/main/resources/ethereumj.conf) can be set from command line.
